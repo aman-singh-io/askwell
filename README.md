@@ -26,3 +26,10 @@ Docs live in `docs/` (`project.md` is the source of truth, `plan.md` the build o
 | `pnpm lint` | Lint the repo |
 | `pnpm test` | Run all tests (Vitest) |
 | `pnpm build` | Build every workspace |
+
+## Deploy
+
+- Vercel project with root directory `apps/web`.
+- Every PR gets a preview deployment.
+- Production is built from `main`, but automatic promotion is off. Only the product owner promotes a build.
+- Previews are protected. Agents send the header `x-vercel-protection-bypass: $VERCEL_AUTOMATION_BYPASS_SECRET` (plus `x-vercel-set-bypass-cookie: true` on the first browser request).
