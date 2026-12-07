@@ -1,0 +1,9 @@
+{
+  "name": "@askwell/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "types": "./types.ts",
+  "exports": { "./types": "./types.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json" }
+}
